@@ -149,7 +149,7 @@ See [docs/METHODOLOGY.md](docs/METHODOLOGY.md) (one page).
 
 ## Use of AI-assisted tools
 
-I searched for and selected the three publications, read the full texts, and carried out the H-O-C-E extraction in `data/studies.json`. I also wrote the application code, README and methodology. My use of AI tools was minimal and limited to [e.g. language editing, debugging]. I checked every extracted number, figure and table reference against the original publications.
+I searched for and selected the three publications, read the full texts, and carried out the H-O-C-E extraction in `data/studies.json`. I also wrote the application code, README and methodology. My use of AI tools was minimal and limited to language editing and debugging. I checked every extracted number, figure and table reference against the original publications.
 
 ## License
 
