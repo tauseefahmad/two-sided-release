@@ -153,4 +153,4 @@ I searched for and selected the three publications, read the full texts, and car
 
 ## License
 
-Code: MIT. Extracted data: CC BY 4.0, with credit to the original publications.
+Code: MIT (see [LICENSE](LICENSE)). My extraction of the three publications (`extraction/`, `data/studies.json`): CC BY 4.0, with credit to the original publications. The Hi Knowledge freshwater subset (`data/hi-knowledge-*`) remains under the terms of its original source (see "Data and attribution").
