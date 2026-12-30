@@ -1,0 +1,10 @@
+﻿group,code,label,text
+compared,HA,Home vs. away,"Same species, native range vs. invaded range (biogeographical comparison)"
+compared,AN,Aliens vs. natives,Newcomer compared with the local species where it now lives (community comparison)
+compared,INi,Invasive vs. non-invasive aliens,Successful vs. unsuccessful introduced species
+indicator,I,Infestation,"Number, prevalence or abundance of enemies on the host"
+indicator,D,Damage,Amount of tissue eaten or harm done by enemies
+indicator,P,Performance,"Growth, survival or fitness of the host in response to enemies"
+enemies,,No differentiation,
+enemies,s,Specialists,
+enemies,g,Generalists,

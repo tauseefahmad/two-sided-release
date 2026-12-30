@@ -1,0 +1,11 @@
+﻿field,value
+id,ERH
+name,Enemy Release Hypothesis
+definition,A reduced pressure by enemies in the non-native range contributes to invasion success.
+definition_source_label,"Heger et al. (2024), Research Ideas and Outcomes 10: e107393"
+definition_source_url,https://doi.org/10.3897/rio.10.e107393
+older_definition,The absence of enemies in the exotic range is a cause of invasion success (Jeschke et al. 2012; Heger & Jeschke 2018).
+explanation,"An organism moved to a new region often arrives without the parasites, pathogens, predators or herbivores that held it in check at home. If the enemies it meets in the new region also attack it less than they attack the native species, the newcomer gets an advantage in growth, survival or competition."
+explanation,"The hypothesis has two links: (1) a pattern link, that the invader experiences less enemy pressure, and (2) a causal link, that this lower pressure helps it become invasive. Most field studies, including all three here, test only the first link."
+explanation,"'Less enemy pressure' needs a reference point. Hi Knowledge splits the hypothesis by that reference point (the invader in its native range vs. the invader in its new range, or the newcomer against the local species it now lives alongside) and by what is measured (how many enemies infest it, how much damage they do, or how well the invader performs)."
+thesis,"Each of the three studies holds evidence on both sides. Its verdict depends on one choice: what counts as enemy pressure. That choice changes the meaning of the hypothesis, not the measurement."

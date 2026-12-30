@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two-sided release: enemy release in three freshwater studies</title>
+<meta name="description" content="Three freshwater tests of the enemy release hypothesis, each holding evidence on both sides, traced to tables and figures.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div>
+        <h1>Two-sided release</h1>
+        <p class="sub">Enemy release in three freshwater studies, and why each can be read both ways</p>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <a role="tab" href="#sides" data-tab="sides">Weigh the evidence</a>
+      <a role="tab" href="#overview" data-tab="overview">Hypothesis</a>
+      <a role="tab" href="#compare" data-tab="compare">Compare H·O·C·E</a>
+      <a role="tab" href="#evidence" data-tab="evidence">Evidence</a>
+      <a role="tab" href="#differences" data-tab="differences">Differences</a>
+      <a role="tab" href="#hik" data-tab="hik">Hi Knowledge data</a>
+      <a role="tab" href="#sources" data-tab="sources">Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <p class="loading" id="loading">Loading data…</p>
+
+  <!-- OVERVIEW -->
+  <section id="tab-overview" class="tab" hidden>
+    <div class="grid-2">
+      <div>
+        <p class="eyebrow">The hypothesis</p>
+        <h2 id="hyp-name"></h2>
+        <blockquote class="definition" id="hyp-def"></blockquote>
+        <p class="muted small" id="hyp-def-src"></p>
+        <div id="hyp-explain" class="prose"></div>
+      </div>
+      <aside class="card study-list">
+        <p class="eyebrow">The three studies</p>
+        <div id="study-cards"></div>
+      </aside>
+    </div>
+
+    <div class="card mt">
+      <div class="card-head">
+        <div>
+          <p class="eyebrow">Where each study sits</p>
+          <h3>Sub-hypotheses after Hi Knowledge: what is compared × what is measured</h3>
+        </div>
+        <p class="muted small">Numbers = freshwater rows in the Hi Knowledge sheet. Click a cell to see them.</p>
+      </div>
+      <div id="hierarchy" class="hierarchy" role="grid" aria-label="Sub-hypothesis map"></div>
+      <p class="muted small mt-s">Coloured chips are the three studies, coded by me with the same scheme. A chip with a dashed border marks an indirect comparison.</p>
+    </div>
+  </section>
+
+  <!-- BOTH SIDES -->
+  <section id="tab-sides" class="tab" hidden>
+    <div class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Enemy release hypothesis · three freshwater studies</p>
+        <h2 class="hero-title">Did the invaders escape their enemies? It depends on how you count.</h2>
+        <p class="hero-sub" id="thesis"></p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#balances" id="start-weighing">Weigh the evidence</a>
+          <a class="btn" href="#overview">What is enemy release?</a>
+        </div>
+      </div>
+      <svg class="hero-scale" viewBox="-6 0 232 150" role="img" aria-label="A balance scale">
+        <path d="M 96 140 L 110 40 L 124 140 Z" class="post"/>
+        <g transform="rotate(-8 110 40)">
+          <line x1="30" y1="40" x2="190" y2="40" class="bar"/>
+          <line x1="30" y1="40" x2="30" y2="78" class="rope"/><line x1="190" y1="40" x2="190" y2="78" class="rope"/>
+          <path d="M 2 78 Q 30 104 58 78 Z" class="dish"/><path d="M 162 78 Q 190 104 218 78 Z" class="dish"/>
+          <circle cx="18" cy="70" r="8" class="w-for"/><circle cx="36" cy="70" r="8" class="w-for"/>
+          <circle cx="190" cy="70" r="8" class="w-against"/>
+          <circle cx="110" cy="40" r="6" class="pivot"/>
+        </g>
+      </svg>
+    </div>
+    <p class="muted small how">For each study, pick a reading of "enemy pressure", or click single items to count them or set them aside. The scale tips by how many items count on each side. Every item links to its table or figure.</p>
+    <div class="scoreboard" id="scoreboard" aria-live="polite"></div>
+    <div id="balances"></div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="tab-compare" class="tab" hidden>
+    <div class="toolbar">
+      <div class="seg" role="group" aria-label="Lenses">
+        <span class="seg-label">Lenses</span>
+        <button class="chip lens on" data-lens="H" aria-pressed="true"><b>H</b> Hypothesis</button>
+        <button class="chip lens on" data-lens="O" aria-pressed="true"><b>O</b> Operationalization</button>
+        <button class="chip lens on" data-lens="C" aria-pressed="true"><b>C</b> Context</button>
+        <button class="chip lens on" data-lens="E" aria-pressed="true"><b>E</b> Evidence</button>
+      </div>
+      <label class="switch"><input type="checkbox" id="detail-toggle"> Show all points</label>
+      <input type="search" id="find" placeholder="Find in the extraction, e.g. prevalence" aria-label="Find in the extraction">
+      <span class="small muted" id="find-count"></span>
+    </div>
+    <div class="scroll-x">
+      <table class="hoce-grid" id="hoce"></table>
+    </div>
+    <p class="muted small">Click any cell for the full extraction and the exact place in the paper (section, figure or table).</p>
+  </section>
+
+  <!-- EVIDENCE -->
+  <section id="tab-evidence" class="tab" hidden>
+    <div class="card-head">
+      <div>
+        <p class="eyebrow">Reported evidence</p>
+        <h3>Invader vs. its reference, as each study defines the reference</h3>
+      </div>
+      <div class="legend">
+        <span><i class="sw inv"></i>Invader</span>
+        <span><i class="sw ref"></i>Reference</span>
+      </div>
+    </div>
+    <div id="evidence-chart"></div>
+    <div id="design-table-wrap" class="card mt">
+      <p class="eyebrow">Study designs side by side</p>
+      <table class="plain" id="design-table"></table>
+    </div>
+  </section>
+
+  <!-- DIFFERENCES -->
+  <section id="tab-differences" class="tab" hidden>
+    <div class="toolbar">
+      <div class="seg" role="group" aria-label="Difference type">
+        <span class="seg-label">Show</span>
+        <button class="chip kind on" data-kind="all" aria-pressed="true">All</button>
+        <button class="chip kind" data-kind="meaning" aria-pressed="false">Meaning of the hypothesis</button>
+        <button class="chip kind" data-kind="measurement" aria-pressed="false">Measurement only</button>
+        <button class="chip kind" data-kind="context" aria-pressed="false">Context</button>
+      </div>
+      <button class="chip quiz-toggle" id="quiz-toggle" aria-pressed="false">Test yourself</button>
+      <span class="quiz-score small" id="quiz-score" hidden></span>
+    </div>
+    <div class="callout">
+      <b>How to read this.</b> A <span class="tag meaning">meaning</span> difference changes the claim being tested, so the studies could disagree without either being wrong. A <span class="tag measurement">measurement</span> difference keeps the claim but uses another instrument, sample or baseline, so it changes how far we trust or can compare the numbers.
+    </div>
+    <div id="diff-cards" class="diff-grid"></div>
+  </section>
+
+  <!-- HI KNOWLEDGE -->
+  <section id="tab-hik" class="tab" hidden>
+    <div class="grid-2">
+      <div>
+        <p class="eyebrow">Expert-annotated sheet</p>
+        <h3>Freshwater studies in the Hi Knowledge enemy release data</h3>
+        <p class="prose" id="hik-intro"></p>
+      </div>
+      <div class="stat-row" id="hik-stats"></div>
+    </div>
+    <div class="toolbar">
+      <label>Sub-hypothesis <select id="hik-code"><option value="">All</option></select></label>
+      <label>Verdict <select id="hik-verdict"><option value="">All</option></select></label>
+      <input type="search" id="hik-search" placeholder="Search species, author…" aria-label="Search">
+      <button class="chip" id="hik-clear">Clear</button>
+    </div>
+    <div class="scroll-x">
+      <table class="plain zebra" id="hik-table"></table>
+    </div>
+    <h3 class="mt">The three studies, coded with the same scheme</h3>
+    <table class="plain" id="hik-ours"></table>
+  </section>
+
+  <!-- SOURCES -->
+  <section id="tab-sources" class="tab" hidden>
+    <p class="eyebrow">Publications</p>
+    <ol id="refs" class="refs"></ol>
+    <p class="eyebrow mt">Hypothesis and data</p>
+    <ul class="refs" id="refs-other"></ul>
+  </section>
+</main>
+
+<aside class="srcpanel" id="srcpanel" data-open="no" inert tabindex="-1">
+  <div class="panel-head">
+    <div id="panel-title"></div>
+    <button class="icon" id="panel-close" aria-label="Close">×</button>
+  </div>
+  <div class="panel-body" id="panel-body"></div>
+</aside>
+<div class="veil" id="veil" hidden></div>
+<div class="tip" id="hint" role="tooltip" hidden></div>
+
+<footer class="wrap foot">
+  <p>Keys <kbd>1</kbd>–<kbd>7</kbd> switch views, <kbd>Esc</kbd> closes the source panel · EcoAIRE screening task, Ref. 44/2026 · Data extracted from the cited publications · <a href="https://github.com/tauseefahmad/two-sided-release">Source code</a></p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

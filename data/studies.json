@@ -1,0 +1,787 @@
+{
+  "hypothesis": {
+    "id": "ERH",
+    "name": "Enemy Release Hypothesis",
+    "definition": "A reduced pressure by enemies in the non-native range contributes to invasion success.",
+    "definition_source": {
+      "label": "Heger et al. (2024), Research Ideas and Outcomes 10: e107393",
+      "url": "https://doi.org/10.3897/rio.10.e107393"
+    },
+    "older_definition": "The absence of enemies in the exotic range is a cause of invasion success (Jeschke et al. 2012; Heger & Jeschke 2018).",
+    "explanation": [
+      "An organism moved to a new region often arrives without the parasites, pathogens, predators or herbivores that held it in check at home. If the enemies it meets in the new region also attack it less than they attack the native species, the newcomer gets an advantage in growth, survival or competition.",
+      "The hypothesis has two links: (1) a pattern link, that the invader experiences less enemy pressure, and (2) a causal link, that this lower pressure helps it become invasive. Most field studies, including all three here, test only the first link.",
+      "'Less enemy pressure' needs a reference point. Hi Knowledge splits the hypothesis by that reference point (the invader in its native range vs. the invader in its new range, or the newcomer against the local species it now lives alongside) and by what is measured (how many enemies infest it, how much damage they do, or how well the invader performs)."
+    ],
+    "hierarchy": {
+      "compared": [
+        {
+          "code": "HA",
+          "label": "Home vs. away",
+          "text": "Same species, native range vs. invaded range (biogeographical comparison)"
+        },
+        {
+          "code": "AN",
+          "label": "Aliens vs. natives",
+          "text": "Newcomer compared with the local species where it now lives (community comparison)"
+        },
+        {
+          "code": "INi",
+          "label": "Invasive vs. non-invasive aliens",
+          "text": "Successful vs. unsuccessful introduced species"
+        }
+      ],
+      "indicator": [
+        {
+          "code": "I",
+          "label": "Infestation",
+          "text": "Number, prevalence or abundance of enemies on the host"
+        },
+        {
+          "code": "D",
+          "label": "Damage",
+          "text": "Amount of tissue eaten or harm done by enemies"
+        },
+        {
+          "code": "P",
+          "label": "Performance",
+          "text": "Growth, survival or fitness of the host in response to enemies"
+        }
+      ],
+      "enemies": [
+        {
+          "code": "",
+          "label": "No differentiation"
+        },
+        {
+          "code": "s",
+          "label": "Specialists"
+        },
+        {
+          "code": "g",
+          "label": "Generalists"
+        }
+      ]
+    }
+  },
+  "studies": [
+    {
+      "id": "goby",
+      "short": "Round goby, Rhine",
+      "color": "#2a6f97",
+      "citation": "Emde, S., Rueckert, S., Palm, H. W. & Klimpel, S. (2012). Invasive Ponto-Caspian amphipods and fish increase the distribution range of the acanthocephalan Pomphorhynchus tereticollis in the River Rhine. PLoS ONE 7(12): e53218.",
+      "authors_short": "Emde et al. 2012",
+      "doi": "10.1371/journal.pone.0053218",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218",
+      "access": "Open access (CC BY)",
+      "invader": "Round goby (Neogobius melanostomus), fish",
+      "enemy_type": "Metazoan parasites",
+      "verdict": "supports",
+      "verdict_label": "Supports (with tension)",
+      "hik_coding": [
+        {
+          "code": "HAI",
+          "verdict": "Supported",
+          "note": "Native-range vs. invaded-range parasite fauna; indicator = infestation (species richness). Coded by me with the Hi Knowledge scheme; this paper is not in the sheet."
+        }
+      ],
+      "H": {
+        "summary": "Enemy release is read as loss of the parasite fauna the goby carries in its native Ponto-Caspian range. The paper's main aim is parasite distribution; enemy release is evaluated in the discussion.",
+        "points": [
+          "The introduction lists enemy release (loss of the original parasite burden) as one of several possible outcomes when an infected host invades, next to parasite spillover and the invader acting as a new host for local parasites.",
+          "The authors conclude that the goby has lost most of its native parasite fauna, which they say would support enemy release.",
+          "They add that no parasite yet uses the goby as a final (definitive) host, which they link to how recent the invasion is."
+        ],
+        "sources": [
+          {
+            "where": "Introduction, first paragraph (outcomes 1–3)",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218"
+          },
+          {
+            "where": "Discussion › 'Parasite Fauna of Neogobius melanostomus'",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218"
+          }
+        ]
+      },
+      "O": {
+        "summary": "One field sample of the invader, examined for all metazoan parasites, compared against parasite lists published for its native range.",
+        "variables": [
+          "Parasite species richness (vs. native-range literature)",
+          "Prevalence",
+          "Mean abundance",
+          "Mean intensity",
+          "Fish length vs. parasite intensity",
+          "Diet (index of relative importance)",
+          "Parasites in 10,032 amphipods (possible intermediate hosts)"
+        ],
+        "points": [
+          "40 round gobies caught by rod, May–June 2009, Rhine km 742 between Neuss and Düsseldorf; frozen, measured, guts and organs searched under a stereomicroscope.",
+          "Infection described with prevalence, mean abundance and mean intensity (Bush et al. 1997 terms).",
+          "10,032 amphipods kick-sampled at the same site, digested in pepsin-HCl and checked for larval parasites.",
+          "The enemy-release comparison itself is not statistical: three species found here vs. more than ten usually reported in native habitats (16 listed for the Black Sea).",
+          "Spearman correlation between fish length and P. tereticollis intensity."
+        ],
+        "sources": [
+          {
+            "where": "Materials and Methods › Sampling; Parasitological Data; Fish Stomach Content Analyses",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218"
+          },
+          {
+            "where": "Table 2 (parasitological calculations for N. melanostomus)",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218#pone-0053218-t002"
+          },
+          {
+            "where": "Table 1 (feeding ecology)",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218#pone-0053218-t001"
+          }
+        ]
+      },
+      "C": {
+        "summary": "Large, heavily invaded European river; one site and one season; recent invader.",
+        "points": [
+          "Lower Rhine, Germany: the amphipods at the site were all invasive Ponto-Caspian or other non-native species; no native amphipods were found.",
+          "The acanthocephalan P. tereticollis uses amphipods as intermediate hosts; the invading goby eats mostly amphipods, so diet links it to local parasites.",
+          "Single site, single sampling period (May–June 2009), 40 fish: the authors list this as a limitation.",
+          "Enemies considered: metazoan parasites only (no predators, no microparasites)."
+        ],
+        "sources": [
+          {
+            "where": "Results › Amphipod Data; Fig. 2 (four invasive amphipod species)",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218#pone-0053218-g002"
+          },
+          {
+            "where": "Discussion › 'Amphipoda Fauna'; 'P. tereticollis Distribution and Migration Ways'",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218"
+          }
+        ]
+      },
+      "E": {
+        "summary": "Few parasite species (consistent with release), but one local parasite infects almost every fish.",
+        "points": [
+          "Three parasite species in the goby: Raphidascaris acus and Paracuaria adunca (nematodes, 2.5% each) and Pomphorhynchus tereticollis (acanthocephalan).",
+          "P. tereticollis: prevalence 90%, mean intensity 11.9, mean abundance 10.7; only larval stages (cystacanths), no adults.",
+          "Intensity rose with fish length (r = 0.70, p < 0.0001).",
+          "Only 2 of 5,454 Dikerogammarus villosus (0.04%) carried P. tereticollis; other amphipods were uninfected.",
+          "Read for this app: species richness supports release, but infection level by a local generalist is high, so 'release' holds for parasite diversity, not obviously for parasite load."
+        ],
+        "sources": [
+          {
+            "where": "Table 2",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218#pone-0053218-t002"
+          },
+          {
+            "where": "Fig. 3 (P. tereticollis vs. fish length)",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218#pone-0053218-g003"
+          },
+          {
+            "where": "Fig. 5 (cystacanth from the goby)",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218#pone-0053218-g005"
+          },
+          {
+            "where": "Results › Fish Data › Parasite fauna",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218"
+          }
+        ]
+      },
+      "metrics": [
+        {
+          "label": "Parasite species",
+          "invader": 3,
+          "reference": 16,
+          "reference_label": "native range (Black Sea, literature)",
+          "unit": "species",
+          "direction": "lower_supports"
+        }
+      ],
+      "design": {
+        "type": "Observational field survey",
+        "realism": "Field",
+        "sites": "1",
+        "n": "40 fish; 10,032 amphipods",
+        "stats": "Descriptive for the release comparison; Spearman correlation",
+        "year": "2009"
+      },
+      "sides": {
+        "question": "Is enemy pressure the number of parasite species, or how heavily the fish are infected?",
+        "for": [
+          {
+            "text": "3 parasite species found, against 16 listed for the native Black Sea range",
+            "where": "Table 2; Discussion › Parasite Fauna",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218#pone-0053218-t002"
+          },
+          {
+            "text": "Two of the three species are rare (2.5% prevalence each)",
+            "where": "Table 2",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218#pone-0053218-t002"
+          },
+          {
+            "text": "No parasite uses the goby as its final host yet",
+            "where": "Discussion › Parasite Fauna",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218"
+          }
+        ],
+        "against": [
+          {
+            "text": "P. tereticollis in 90% of fish, 11.9 worms per infected fish on average",
+            "where": "Table 2",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218#pone-0053218-t002"
+          },
+          {
+            "text": "Larger fish carry more worms (r = 0.70)",
+            "where": "Fig. 3",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218#pone-0053218-g003"
+          },
+          {
+            "text": "Its main food, amphipods, is the parasite's route into the fish",
+            "where": "Table 1; Discussion",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053218#pone-0053218-t001"
+          }
+        ],
+        "readings": [
+          {
+            "label": "Count parasite species",
+            "verdict": "Released: the goby left most of its native parasite species behind.",
+            "counts": {
+              "for": [
+                0,
+                1,
+                2
+              ],
+              "against": []
+            }
+          },
+          {
+            "label": "Measure infection load",
+            "verdict": "Not released: nearly every fish carries a local parasite, often many.",
+            "counts": {
+              "for": [],
+              "against": [
+                0,
+                1,
+                2
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "bivalves",
+      "short": "Bivalves, N. Europe",
+      "color": "#5b8c3a",
+      "citation": "Taskinen, J., Urbańska, M., Ercoli, F., Andrzejewski, W., Ożgo, M., Deng, B., Choo, J. M. & Riccardi, N. (2021). Parasites in sympatric populations of native and invasive freshwater bivalves. Hydrobiologia 848: 3167–3178.",
+      "authors_short": "Taskinen et al. 2021",
+      "doi": "10.1007/s10750-020-04284-0",
+      "url": "https://link.springer.com/article/10.1007/s10750-020-04284-0",
+      "access": "Open access (CC BY 4.0)",
+      "invader": "Sinanodonta woodiana, Dreissena polymorpha, Corbicula fluminea (bivalves)",
+      "enemy_type": "Parasites (trematodes, water mites, ciliates and others)",
+      "verdict": "supports",
+      "verdict_label": "Supports (invader-specific)",
+      "hik_coding": [
+        {
+          "code": "ANI",
+          "verdict": "Supported",
+          "note": "Invaders vs. sympatric natives; indicator = infestation (richness, summed prevalence). Coded by me; published after the Hi Knowledge search (Nov 2016)."
+        }
+      ],
+      "H": {
+        "summary": "Enemy release as enemy-mediated competitive release: invaders are less harmed by local parasites than the native species they compete with.",
+        "points": [
+          "The authors state that introduced species should benefit from enemy-mediated competition because natural enemies such as parasites harm them less than native competitors.",
+          "Their working hypothesis: invasive bivalves carry, on average, fewer parasite taxa and lower prevalence than native bivalves at the same site.",
+          "The native range of the invaders is not part of the test."
+        ],
+        "sources": [
+          {
+            "where": "Abstract; Introduction (rationale of the ERH, aim of the study)",
+            "url": "https://link.springer.com/article/10.1007/s10750-020-04284-0"
+          }
+        ]
+      },
+      "O": {
+        "summary": "Paired, within-site comparison of parasite pressure in native and invasive bivalves living side by side.",
+        "variables": [
+          "Parasite taxon richness",
+          "Prevalence per parasite taxon",
+          "Summed prevalence (sum of prevalences of all taxa)",
+          "Site-level native vs. invasive means"
+        ],
+        "points": [
+          "8 waterbodies with at least one native and one invasive species: Lake Võrtsjärv (Estonia) and 7 sites in Poland (ponds, lakes, a canal, two rivers).",
+          "Sampled May–July 2017–2018, target 30 individuals per species per site; 1,059 bivalves in total.",
+          "Mantle, gills, digestive gland and gonad pressed between glass plates and examined with transmitted light.",
+          "Presence/absence prevalence, taxon richness and summed prevalence per host species.",
+          "Paired t-tests across sites (site = replicate); χ² tests within sites; species with fewer than 15 individuals excluded from site means."
+        ],
+        "sources": [
+          {
+            "where": "Materials and methods › Collection and examination of bivalves",
+            "url": "https://link.springer.com/article/10.1007/s10750-020-04284-0"
+          },
+          {
+            "where": "Materials and methods › Statistical analyses",
+            "url": "https://link.springer.com/article/10.1007/s10750-020-04284-0"
+          }
+        ]
+      },
+      "C": {
+        "summary": "Many lakes and rivers; invaders from different families, one of them in the same family as the natives.",
+        "points": [
+          "Natives: Anodonta anatina, A. cygnea, Pseudanodonta complanata, Unio pictorum, U. tumidus (all Unionidae).",
+          "Invaders: S. woodiana (Unionidae, same family as the natives), D. polymorpha (Dreissenidae), C. fluminea (Corbiculidae).",
+          "Native freshwater mussels are declining, partly because of these invaders: the motivation is conservation.",
+          "Ciliates could not be recorded in the frozen Võrtsjärv samples."
+        ],
+        "sources": [
+          {
+            "where": "Table 1 (occurrence of 15 parasite taxa per host species)",
+            "url": "https://link.springer.com/article/10.1007/s10750-020-04284-0#Tab1"
+          },
+          {
+            "where": "Supplementary material (site-specific results)",
+            "url": "https://link.springer.com/article/10.1007/s10750-020-04284-0"
+          }
+        ]
+      },
+      "E": {
+        "summary": "Natives carry 2.3× more parasite taxa and 2.4× higher summed prevalence; one invader has none at all, another is quite heavily infected.",
+        "points": [
+          "Mean taxon richness per site: natives 4.8 ± 0.5 vs. invaders 2.1 ± 0.6 (paired t = 3.70, df = 7, p = 0.008).",
+          "Mean summed prevalence: natives 151 ± 27% vs. invaders 64 ± 24% (p = 0.049).",
+          "C. fluminea: no parasites at all. D. polymorpha: 5 taxa. S. woodiana: 6 taxa, with high values at some sites.",
+          "Authors' reading: supports enemy release, but its role can be invader-specific."
+        ],
+        "sources": [
+          {
+            "where": "Fig. 1 (richness, native vs. invasive per site)",
+            "url": "https://link.springer.com/article/10.1007/s10750-020-04284-0#Fig1"
+          },
+          {
+            "where": "Fig. 2 (summed prevalence per site)",
+            "url": "https://link.springer.com/article/10.1007/s10750-020-04284-0#Fig2"
+          },
+          {
+            "where": "Table 1",
+            "url": "https://link.springer.com/article/10.1007/s10750-020-04284-0#Tab1"
+          }
+        ]
+      },
+      "metrics": [
+        {
+          "label": "Parasite taxa per host (site mean)",
+          "invader": 2.1,
+          "reference": 4.8,
+          "reference_label": "native bivalves, same sites",
+          "unit": "taxa",
+          "direction": "lower_supports"
+        },
+        {
+          "label": "Summed prevalence (site mean)",
+          "invader": 64,
+          "reference": 151,
+          "reference_label": "native bivalves, same sites",
+          "unit": "%",
+          "direction": "lower_supports"
+        }
+      ],
+      "design": {
+        "type": "Observational field survey (paired)",
+        "realism": "Field",
+        "sites": "8",
+        "n": "1,059 bivalves, 8 species",
+        "stats": "Paired t-tests, χ² tests",
+        "year": "2017–2018"
+      },
+      "sides": {
+        "question": "Should the invaders be judged together, or one species at a time?",
+        "for": [
+          {
+            "text": "Natives carry 4.8 parasite taxa, invaders 2.1 (p = 0.008)",
+            "where": "Fig. 1",
+            "url": "https://link.springer.com/article/10.1007/s10750-020-04284-0#Fig1"
+          },
+          {
+            "text": "Summed prevalence 151% in natives vs. 64% in invaders (p = 0.049)",
+            "where": "Fig. 2",
+            "url": "https://link.springer.com/article/10.1007/s10750-020-04284-0#Fig2"
+          },
+          {
+            "text": "Corbicula fluminea: no parasites found at all",
+            "where": "Table 1",
+            "url": "https://link.springer.com/article/10.1007/s10750-020-04284-0#Tab1"
+          }
+        ],
+        "against": [
+          {
+            "text": "Sinanodonta woodiana carries 6 parasite taxa",
+            "where": "Table 1",
+            "url": "https://link.springer.com/article/10.1007/s10750-020-04284-0#Tab1"
+          },
+          {
+            "text": "S. woodiana infection is high at some sites",
+            "where": "Results; supplementary site data",
+            "url": "https://link.springer.com/article/10.1007/s10750-020-04284-0"
+          },
+          {
+            "text": "Dreissena polymorpha carries 5 parasite taxa",
+            "where": "Table 1",
+            "url": "https://link.springer.com/article/10.1007/s10750-020-04284-0#Tab1"
+          }
+        ],
+        "readings": [
+          {
+            "label": "Pool all invaders",
+            "verdict": "Released: as a group, invaders face less than half the parasite pressure of natives.",
+            "counts": {
+              "for": [
+                0,
+                1
+              ],
+              "against": []
+            }
+          },
+          {
+            "label": "Judge each invader",
+            "verdict": "It depends: Corbicula is fully released, Sinanodonta much less so.",
+            "counts": {
+              "for": [
+                2
+              ],
+              "against": [
+                0,
+                1,
+                2
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "milfoil",
+      "short": "Watermilfoil, Connecticut",
+      "color": "#b5651d",
+      "citation": "Steele, L., Ray, C. & Guidone, M. (2018). High phenolic content fails to deter mesograzer consumption of Myriophyllum spicatum (Eurasian watermilfoil) in New England. Aquatic Ecology 52: 255–267.",
+      "authors_short": "Steele et al. 2018",
+      "doi": "10.1007/s10452-018-9661-8",
+      "url": "https://doi.org/10.1007/s10452-018-9661-8",
+      "alt_url": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1135&context=bio_fac",
+      "access": "Publisher copy on the authors' institutional repository",
+      "invader": "Eurasian watermilfoil (Myriophyllum spicatum), aquatic plant",
+      "enemy_type": "Herbivores (generalist grazers, one specialist weevil)",
+      "verdict": "contradicts",
+      "verdict_label": "Contradicts (mostly)",
+      "hik_coding": [
+        {
+          "code": "ANDg",
+          "verdict": "Questioned",
+          "note": "Invader vs. native plant; indicator = damage (consumption); generalist grazers. Coded by me; published after the Hi Knowledge search."
+        },
+        {
+          "code": "HAD",
+          "verdict": "Questioned",
+          "note": "Indirect: consumption in the invaded range vs. a published native-range rate."
+        }
+      ],
+      "H": {
+        "summary": "Enemy release as reduced control by herbivores, possibly helped by chemical defence that native grazers are not adapted to.",
+        "points": [
+          "The authors frame enemy release as a plant outside its native range being controlled less by herbivores, pathogens or parasites, which gives it a competitive edge.",
+          "For this to work, specialist enemies must be missing and generalists must attack native plants more than the invader.",
+          "Competing idea tested at the same time: biotic resistance, where native grazers keep the invader in check."
+        ],
+        "sources": [
+          {
+            "where": "Introduction",
+            "url": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1135&context=bio_fac"
+          }
+        ]
+      },
+      "O": {
+        "summary": "Laboratory feeding experiments with native grazers plus chemistry of the plants.",
+        "variables": [
+          "Growth-corrected change in plant wet mass over 7 days (no-choice and choice trials)",
+          "Total reactive phenolics (µg per mg dry mass, Folin–Denis)",
+          "Grazers from an invaded ('experienced') vs. an uninvaded ('naïve') pond",
+          "Field densities of grazers",
+          "Estimated grazing vs. plant growth (g m⁻² day⁻¹)"
+        ],
+        "points": [
+          "No-choice trials: milfoil alone with each grazer; choice trials: milfoil vs. the native Elodea canadensis.",
+          "Grazers from the invaded pond compared with grazers from a pond without milfoil.",
+          "Phenolics measured in milfoil and three native plants.",
+          "Native-range comparison is indirect: a literature value for a different amphipod (Gammarus salinus).",
+          "Tests: t-tests, Mann–Whitney U, Kruskal–Wallis, one-way ANOVA with Tukey, Wilcoxon signed-rank."
+        ],
+        "sources": [
+          {
+            "where": "Methods › Experienced herbivore feeding experiments; Experienced vs. naïve no-choice experiments; Naïve herbivore choice experiment",
+            "url": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1135&context=bio_fac"
+          },
+          {
+            "where": "Methods › Total reactive phenolic content; Potential of amphipods and snails to reduce milfoil biomass",
+            "url": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1135&context=bio_fac"
+          }
+        ]
+      },
+      "C": {
+        "summary": "Two small ponds, laboratory conditions without predators; enemies are herbivores, not parasites.",
+        "points": [
+          "Osbourndale Pond (Derby, CT, with milfoil) and Colony Pond (Ansonia, CT, no milfoil), 1.6 km apart; trials in 2013–2014.",
+          "Grazers: amphipod Hyalella azteca, snail Physella sp., mayfly larvae Caenis sp. (generalists) and the milfoil weevil Euhrychiopsis lecontei (specialist, native to North America).",
+          "Native plants: Elodea canadensis, Ceratophyllum demersum, Potamogeton berchtoldii.",
+          "Trials ran without predators of the grazers; the authors note predators could limit grazing in the field."
+        ],
+        "sources": [
+          {
+            "where": "Methods › Study locale and species; Herbivore and plant surveys",
+            "url": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1135&context=bio_fac"
+          }
+        ]
+      },
+      "E": {
+        "summary": "Milfoil is chemically better defended, but native grazers eat it anyway — at least as much as the native plant, and far more than reported from its native range.",
+        "points": [
+          "Phenolics in milfoil 2.7× E. canadensis, 2.6× C. demersum and 2.1× P. berchtoldii (ANOVA p = 0.012; last pair not significant). Consistent with enemy release.",
+          "Amphipods and snails reduced milfoil mass in no-choice trials; mayflies did not.",
+          "In choice trials, experienced amphipods and snails ate milfoil and Elodea alike; naïve amphipods ate 2.5× more milfoil than Elodea.",
+          "Amphipod consumption was more than 10× a native-range amphipod rate (indirect comparison).",
+          "Grazing could keep pace with milfoil growth only when growth and density are low.",
+          "Authors' reading: contrary to enemy release; native grazers may provide biotic resistance."
+        ],
+        "sources": [
+          {
+            "where": "Fig. 1 (no-choice trials, experienced grazers)",
+            "url": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1135&context=bio_fac"
+          },
+          {
+            "where": "Fig. 2 (choice trials, milfoil vs. E. canadensis)",
+            "url": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1135&context=bio_fac"
+          },
+          {
+            "where": "Fig. 3 (experienced vs. naïve grazers)",
+            "url": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1135&context=bio_fac"
+          },
+          {
+            "where": "Fig. 4 (naïve choice trials)",
+            "url": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1135&context=bio_fac"
+          },
+          {
+            "where": "Fig. 5 (total reactive phenolics)",
+            "url": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1135&context=bio_fac"
+          },
+          {
+            "where": "Discussion; Conclusion",
+            "url": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1135&context=bio_fac"
+          }
+        ]
+      },
+      "metrics": [
+        {
+          "label": "Naïve amphipods: milfoil eaten vs. Elodea",
+          "invader": 2.5,
+          "reference": 1,
+          "reference_label": "native plant (E. canadensis) = 1",
+          "unit": "× relative",
+          "direction": "lower_supports"
+        },
+        {
+          "label": "Amphipod consumption vs. native-range rate",
+          "invader": 10,
+          "reference": 1,
+          "reference_label": "native-range literature rate = 1 (lower bound, '>10×')",
+          "unit": "× relative",
+          "direction": "lower_supports"
+        },
+        {
+          "label": "Phenolics, milfoil vs. E. canadensis",
+          "invader": 2.7,
+          "reference": 1,
+          "reference_label": "native plant = 1 (higher defence fits ERH)",
+          "unit": "× relative",
+          "direction": "higher_supports"
+        }
+      ],
+      "design": {
+        "type": "Laboratory feeding experiments + chemistry",
+        "realism": "Lab",
+        "sites": "2 ponds (source of animals and plants)",
+        "n": "Small replicated trials (t-test df 9–18); phenolics n = 4–7",
+        "stats": "t, U, Kruskal–Wallis, ANOVA, Wilcoxon",
+        "year": "2013–2014"
+      },
+      "sides": {
+        "question": "Is release shown by the plant's chemical defences, or by what grazers actually eat?",
+        "for": [
+          {
+            "text": "Phenolics 2.1–2.7× higher than in three native plants",
+            "where": "Fig. 5",
+            "url": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1135&context=bio_fac"
+          },
+          {
+            "text": "Mayfly larvae did not reduce milfoil mass",
+            "where": "Fig. 1",
+            "url": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1135&context=bio_fac"
+          },
+          {
+            "text": "Grazers keep pace only when milfoil grows slowly and sparsely",
+            "where": "Results; Discussion",
+            "url": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1135&context=bio_fac"
+          }
+        ],
+        "against": [
+          {
+            "text": "Amphipods and snails reduced milfoil mass",
+            "where": "Fig. 1",
+            "url": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1135&context=bio_fac"
+          },
+          {
+            "text": "No preference for native Elodea; naïve amphipods ate 2.5× more milfoil",
+            "where": "Figs. 2 and 4",
+            "url": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1135&context=bio_fac"
+          },
+          {
+            "text": "Consumption more than 10× a rate reported from the native range",
+            "where": "Discussion",
+            "url": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1135&context=bio_fac"
+          }
+        ],
+        "readings": [
+          {
+            "label": "Look at defences",
+            "verdict": "Released: milfoil is better defended than the native plants.",
+            "counts": {
+              "for": [
+                0,
+                2
+              ],
+              "against": []
+            }
+          },
+          {
+            "label": "Look at consumption",
+            "verdict": "Not released: native grazers eat it readily, defences or not.",
+            "counts": {
+              "for": [
+                1
+              ],
+              "against": [
+                0,
+                1,
+                2
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "differences": [
+    {
+      "id": "reference",
+      "kind": "meaning",
+      "title": "Released compared with what?",
+      "text": "Emde et al. compare the goby with itself in its home range. Taskinen et al. compare invaders with native neighbours in the same lake. Steele et al. mainly compare milfoil with a native plant, and only indirectly with the home range. These are different claims: an invader can have fewer parasites than at home and still as many as its native competitors, or the reverse. Hi Knowledge treats them as separate sub-hypotheses (HA vs. AN).",
+      "studies": [
+        "goby",
+        "bivalves",
+        "milfoil"
+      ],
+      "lens": "H"
+    },
+    {
+      "id": "enemy",
+      "kind": "meaning",
+      "title": "Which enemies count?",
+      "text": "Two studies mean parasites, one means herbivores. Steele et al. also separate generalist grazers from a specialist weevil, and the hypothesis predicts different things for each: specialists should be missing, generalists should prefer natives. Release from parasites says nothing about release from grazers.",
+      "studies": [
+        "goby",
+        "bivalves",
+        "milfoil"
+      ],
+      "lens": "H"
+    },
+    {
+      "id": "diversity-vs-load",
+      "kind": "meaning",
+      "title": "Fewer enemy species, or less enemy pressure?",
+      "text": "The goby has lost most parasite species but 90% of fish carry a local acanthocephalan. If release means 'fewer coevolved species' it is supported; if it means 'less pressure' (the 2024 definition) the high load of one parasite weakens it. The bivalve study measures both richness and prevalence and finds both lower.",
+      "studies": [
+        "goby",
+        "bivalves"
+      ],
+      "lens": "E"
+    },
+    {
+      "id": "success-link",
+      "kind": "meaning",
+      "title": "None of them tests the causal link",
+      "text": "The hypothesis says lower enemy pressure contributes to invasion success. All three studies test only whether the pattern exists (fewer parasites, more or less grazing). None measures invader growth, spread or abundance against enemy pressure, so 'support' here means support for the premise, not for the cause.",
+      "studies": [
+        "goby",
+        "bivalves",
+        "milfoil"
+      ],
+      "lens": "H"
+    },
+    {
+      "id": "indices",
+      "kind": "measurement",
+      "title": "Different infection indices",
+      "text": "Emde et al. use prevalence, mean intensity and mean abundance for each parasite; Taskinen et al. use taxon richness and summed prevalence across all taxa. Both measure infestation, so the meaning is the same; the numbers are just not directly comparable.",
+      "studies": [
+        "goby",
+        "bivalves"
+      ],
+      "lens": "O"
+    },
+    {
+      "id": "baseline",
+      "kind": "measurement",
+      "title": "Where the baseline comes from",
+      "text": "The goby's native-range baseline is a literature list, not a new sample; the milfoil native-range rate comes from a different amphipod species. The bivalve study samples natives and invaders at the same sites at the same time. Same type of claim, very different quality of baseline.",
+      "studies": [
+        "goby",
+        "bivalves",
+        "milfoil"
+      ],
+      "lens": "O"
+    },
+    {
+      "id": "design",
+      "kind": "measurement",
+      "title": "Field survey vs. lab experiment",
+      "text": "The two parasite studies observe natural infection in the field. The milfoil study measures consumption in controlled trials without predators, which isolates the grazer's choice but may overstate field grazing.",
+      "studies": [
+        "goby",
+        "bivalves",
+        "milfoil"
+      ],
+      "lens": "C"
+    },
+    {
+      "id": "scale",
+      "kind": "measurement",
+      "title": "Sample size and statistics",
+      "text": "1 site and 40 fish with no test of the release comparison; 8 sites and 1,059 bivalves with paired tests; 2 ponds and small replicated trials. Confidence in each verdict differs even where the claim is the same.",
+      "studies": [
+        "goby",
+        "bivalves",
+        "milfoil"
+      ],
+      "lens": "O"
+    },
+    {
+      "id": "invader-specific",
+      "kind": "context",
+      "title": "The answer depends on the invader",
+      "text": "Within one study, Corbicula carried no parasites while Sinanodonta, a relative of the native mussels, picked up six taxa. S. woodiana belongs to the same family as the native mussels, which may make it easier for their parasites to use (my reading, not tested in the paper). Either way, 'release' is not a fixed property of being an invader.",
+      "studies": [
+        "bivalves"
+      ],
+      "lens": "C"
+    }
+  ],
+  "thesis": "Each of the three studies holds evidence on both sides. Its verdict depends on one choice: what counts as enemy pressure. That choice changes the meaning of the hypothesis, not the measurement."
+}
